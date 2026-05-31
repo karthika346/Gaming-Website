@@ -1,0 +1,941 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+section{
+    overflow: hidden;
+}
+
+
+/* ----------conatiner1------- */
+
+
+.container1{
+    width: 100%;
+    height: 700px;
+    background-image: url("https://static.vecteezy.com/system/resources/previews/012/678/563/original/abstract-futuristic-gaming-background-overlay-for-copy-space-metal-plate-wallpaper-for-live-streaming-monitor-display-vector.jpg");
+    color: white;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* opacity: 0.5; */
+    overflow: hidden;
+}
+nav{
+   
+    padding:30px 70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:white;
+    font-size:40px;
+    font-weight:bold;
+    font-family: 'Times New Roman', Times, serif;
+   
+}
+
+.menu{
+    display:flex;
+    align-items:center;
+    gap:55px;
+    cursor: pointer;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-size:20px;
+    position: relative;
+    transition: all 1s;
+
+}
+.menu a:hover{
+    color: aqua;
+    transform: scale(1.1);
+}
+.menu button{
+    font-size: 15px;
+   
+    color: white;
+    background-color: black;
+   
+    box-shadow: 0 4px 10px black, 0 6px 10px white;
+}
+
+
+.gaming{
+    width: 100%;
+    padding: 90px;
+    text-align: center;
+    position: relative;
+    animation: updown 2s;
+   
+}
+.game img{
+    width: 100px;
+    height: 100px;
+}
+.gaming11{
+    display:flex;
+}
+.gaming11 h2{
+    margin-top: 40px;
+    margin-left: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+.gaming11{
+    display:flex;
+}
+.gaming11 h2{
+    margin-top: 40px;
+    margin-left: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+input:checked~.menu {
+    left: 0%;
+}
+input {
+    display: none;
+}
+label i{
+    opacity: 0;
+    font-size: 30px;
+}
+
+@keyframes updown {
+    from{
+        opacity: 0;
+        top: -500px;
+    }
+    to{
+        opacity: 1;
+        top: 0;
+    }
+}
+
+.gaming h1{
+    font-size: 50px;
+     font-family: "Crimson Text", serif;
+     background-clip: text;
+     color: transparent;
+     background-image: linear-gradient(lightblue,gray);
+}
+.make p{
+     width: 50%;
+    font-size: 20px;
+    line-height: 25px;
+    text-align: center;
+    margin-top: 30px;
+    margin: auto;
+    
+}
+.gaming button{
+    width: 30%;
+    background-image:linear-gradient(45deg, black, transparent);
+    padding: 15px;
+    border: 1px solid lightblue;
+    color: white;
+    font-size: 20px;
+    border-radius: 30px;
+    padding-left: 10px;
+    margin-top: 40px;
+}
+.star{
+color: yellow;
+
+}
+
+/* *********************about */
+
+.about{
+   
+    
+    background-color: black;
+    position: relative;
+    /* padding: 90px; */
+    display: flex;
+    padding-left: 150px;
+    padding-right: 100px;
+}
+.circle{
+    border-radius: 50%;
+    border: 2px solid rgba(0,170.255,.4);
+    box-shadow: 0 0 10px blue;
+    position: absolute;
+}
+.c1{
+    width: 280px;
+    height: 280px;
+    top: -100px;
+    left: -100px;
+}
+.c2{
+
+    width: 220px;
+    height: 220px;
+    bottom:-100px;
+    right:-100px;
+}
+.star1{
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background:blue;
+    border-radius: 50%;
+     box-shadow: 0 0 10px white;
+    animation:light 2s infinite
+}
+.s1{
+    top: 20%;
+    left: 20%;
+}
+.s2{
+    top: 35%;
+    left: 70%;
+}
+.s3{
+    top: 50%;
+    left: 45%;
+}
+.s4{
+    bottom: 35%;
+    left: 15%;
+}
+.s5{
+    bottom: 25%;
+    right: 25%;
+}
+@keyframes light {
+    from{
+        opacity:0.3;
+        transform: scale(0.5);
+    }
+    to{
+        opacity: 1;
+        transform: scale(1.5);
+    }
+}
+.line{
+    position: absolute;
+    width: 100px;
+    height: 2px;
+    background-image: linear-gradient(to right,transparent,#c706ee);
+    transform: rotate(-40deg);
+    animation: off 2s infinite;
+}
+.l1{
+    top: 18%;
+    left: 30%;
+}
+.l2{
+    top: 28%;
+    right: 15%;
+    animation-delay: 1s;
+}
+.l3{
+    bottom: 25%;
+    left: 55%;
+    animation-delay: 2s; 
+} 
+@keyframes off {
+    from{
+        transform: translate(-200px) rotate(-40deg);
+    }
+    to{
+        transform: translate(200px) rotate(-40deg);
+    }
+}
+
+ 
+.box1{
+   
+    padding: 50px; 
+}
+.box1 img{
+     width: 250px;
+     height: 400px;
+     
+}
+.box2{
+    color: white;
+    padding-top: 70px;
+    width: 70%;
+    text-align: center;
+    display: flex;
+  
+}
+.box2 p{
+  margin-top: 30px;
+  line-height: 30px;
+}
+.box2 h2{
+    color:lightblue;
+}
+.box2 button{
+    width:25%;
+    padding: 10px;
+    background-image:linear-gradient(45deg, black, transparent);
+    color: white;
+    border-radius: 30px;
+    margin-top: 30px;
+     
+}
+.images{
+    height: 300px;
+    overflow: scroll;
+   
+}
+
+::-webkit-scrollbar{
+    width: 6px;
+}
+::-webkit-scrollbar-track{
+    background: transparent;
+}
+::-webkit-scrollbar-thumb{
+    background:lightgray;
+    border-radius: 10px;
+}
+.images img{
+
+     width: 200px;
+     height: 200px;
+
+}
+/* ****************charactr */
+.thechara{
+    
+    /* height: 500px; */
+    background-color: black;
+    display: flex;
+    /* padding: 100px; */
+    padding-left: 100px;
+    padding-right: 100px;
+
+}
+.off{
+    width: 400px;
+    height: 500px;
+    background-image: linear-gradient(blueviolet,gray,transparent 100%);
+     clip-path: ellipse(50% 35% at left);
+     filter: blur(30px);
+     position: relative;
+     left: -50px;
+     animation:offc 5s ;
+     opacity: 0.3;
+}
+@keyframes offc {
+ 0%{
+    opacity: 0;
+    transform: translate( 50px);
+    top: -40%;
+    left: 50%;
+
+ }  
+ 50%{
+    opacity: 1;
+    left: 80%;
+    top: 60%;
+ } 
+ 75%{
+ opacity: 0;
+    transform: translate( 50px);
+    top: -40%;
+    left: 50%;
+ }
+ 100%{
+    opacity: 1;
+    left: 0%;
+    top: 0%;
+ }
+}
+
+
+.character{
+    width: 50%;
+    padding-top: 50px;
+  
+}
+.character h1{
+    color:lightblue;
+}
+.character h2{
+   
+    color: white;
+    margin-top: 30px;
+}
+.character p{
+    color: white;
+    line-height: 30px;
+     margin-top: 30px;
+
+}.kassieimg {
+    width: 40%;
+    padding-left: 50px;
+}
+
+.kassieimg img{
+    width: 200px;
+    height: 400px;
+    margin-left: 80px;
+}
+.scrolling{
+    width: 100%;
+    background-color: black;
+    /* padding: 70px; */
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 61px;
+   
+    
+}
+.scrolling img{
+     animation: flow 4s ;
+    position: relative;
+   
+}
+@keyframes flow {
+    from{
+     opacity: 0;
+     right: -250px;
+    }
+    to{
+        opacity: 1;
+        right: 0;
+    }
+}
+
+.scrolling img:hover{
+    box-shadow: 0 4px 10px white,0 6px 10px lightblue;
+    transform: scale(1.1);
+    gap: 60px;
+}
+/* ***********************top3 */
+
+.top3{
+  
+    padding: 90px;
+    background-image: url("https://img.freepik.com/premium-vector/abstract-futuristic-gaming-background-design_2095-452.jpg");
+}
+.top3 h2{
+     text-align: center;
+     color: lightblue;
+    
+}
+
+.top3 h3{
+     text-align: center;
+     color: lightblue;
+     position: relative;
+     top: -50px;
+}
+
+.overall{
+ 
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    margin-top:80px;
+    animation: card1 2s ease;
+    transition: 1s;
+    
+    
+}
+@keyframes card1 {
+    from{
+        opacity: 0;
+        position: relative;
+        left: -150px;
+      
+    }
+    to{
+        opacity:1;
+        left:0px;
+        transform: rotate(360deg);
+    }
+}
+.box{
+    width: 300px;
+    height: 400px;
+    background-image: linear-gradient(black,lightblue);
+    border-radius: 20px;
+    box-shadow: 0 4px 10px black,0 6px 10px lightblue;
+}
+.box img{
+    width: 200px;
+    height: 250px;
+    margin: auto;
+    position: relative;
+    top: -100px;
+    left: 50px;
+}
+.box button{
+    width: 50%;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+    background-color: transparent;
+    border: 1px solid white;
+    position: relative;
+    left: 80px;
+
+}
+
+/* *****************************review */
+.review{
+      position:relative;
+    overflow:hidden;
+    background-color: black;
+   
+    
+}
+.review span{
+    position:absolute;
+    width:4px;
+    height:4px;
+    background:white;
+    border-radius:50%;
+    box-shadow:0 0 10px white;
+    animation:blink 2s infinite alternate;
+}
+
+.review span:nth-child(3){
+    top:20%;
+    left:20%;
+}
+
+.review span:nth-child(4){
+    top:30%;
+    right:25%;
+}
+
+.review span:nth-child(5){
+    bottom:25%;
+    left:35%;
+}
+
+.review span:nth-child(6){
+    bottom:15%;
+    right:15%;
+}
+
+@keyframes blink{
+    from{
+        opacity:.2;
+        transform:scale(.5);
+    }
+    to{
+        opacity:1;
+        transform:scale(1.5);
+    }
+}
+
+
+
+.wave{
+    position:absolute;
+    width:200%;
+    height:300px;
+    bottom:-120px;
+    left:-50%;
+    border-radius:45%;
+    background:
+    radial-gradient(circle,transparent 55%,blue , transparent 57%);
+    background-size:80px 80px;
+    animation:move 12s linear infinite;
+    opacity:.6;
+}
+
+.wave2{
+    bottom:-150px;
+    animation-duration:18s;
+    opacity:.3;
+}
+
+@keyframes move{
+    from{
+        transform:translateX(0) rotate(0deg);
+    }
+    to{
+        transform: translateX(120px) rotate(360deg);
+    }
+}
+
+.review h2{
+    text-align: center;
+    color: lightblue;
+    padding-top: 50px;
+}
+.allrev{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    padding: 90px;
+    gap: 40px;
+}
+.box11{
+    width: 350px;
+    padding: 30px;
+    height: 200px;
+    background-image: linear-gradient(lightblue,violet);
+
+    clip-path: polygon(
+         0 0,
+        100% 0,
+        100% 65%,
+        75% 100%,
+        0 100%
+    
+    );
+    
+}
+.box11:hover{
+   box-shadow:0px 4px 10px red,0px 6px 10px blueviolet;
+    cursor: pointer;
+    transform: scale(1.1);
+}
+.top{
+    display: flex;
+}
+.top img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.top h5{
+    margin-left: 40px;
+    margin-top: 10px;
+}
+/* ***************footer */
+footer{
+    background-color: black;
+}
+.footer-content{
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 50px;
+    height: 300px;
+    padding: 50px;
+    color: white;
+}
+.link{
+    display: flex;
+    flex-direction: column;
+}
+.footer-content i{
+    font-size: 35px;
+}
+.game{
+    width: 30%;
+}
+.icon i{
+    color: gray;
+}
+
+.game img{
+    width: 100px;
+    height: 100px;
+}
+
+@media only screen  and (max-width:1000px){
+
+  .menu{
+         position: fixed;
+        background-color:black;
+        left: -100%;
+        top: 70px;
+        color: white;
+        width: 100%;
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+        padding: 30px;
+        transition: all 1s;
+    }
+    label i{
+        opacity: 1;
+    }
+    input:checked~.menu {
+    left: 0%;
+    gap: 20px;
+}
+
+}
+
+@media only screen and (min-width:300px) and (max-width:600px){
+  
+
+    nav{
+        flex-wrap: wrap;
+    }
+     .menu{
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+    .contact{
+        font-size: 14px;
+        padding: 16px;
+        border-radius: 30px;
+    }
+    .gaming {
+    width: 100%;
+    
+    padding: 35px;
+
+}
+.gaming h1 {
+    font-size: 25px;
+}
+.make p {
+    
+    font-size: 13px;
+    width: unset;
+}
+.gaming button {
+    width: 67%;
+    font-size: 15px;
+}
+.box2{
+    flex-wrap:wrap;
+    width: 100%;
+}
+.about{
+    flex-wrap: wrap;
+    padding-top: 50px;
+    padding: 40px;
+   
+}
+.c1 {
+    width: 197px;
+    height: 191px;
+}
+.thechara{
+    flex-wrap: wrap;
+    padding: 26px;
+    height: unset;
+}
+.character{
+    width: 100%;
+}
+.scrolling{
+    flex-wrap: wrap;
+}
+.overall{
+    flex-wrap: wrap;
+    height: unset;
+}
+.top3{
+    padding: 25px;
+}
+.allrev{
+    flex-wrap: wrap;
+    padding: 35px;
+    height: unset;
+}
+.footer-content{
+    flex-wrap: wrap;
+    height: unset;
+    justify-content: unset;
+}
+.game{
+    width: 100%;
+}
+.footer-content i {
+    font-size: 26px;
+}
+.box11{
+    height: unset;
+}
+.box button{
+    left: 52px;
+}
+.box2 button{
+    width: 54%;
+   
+}
+.box {
+    width: 266px;
+    padding: 20px;
+}
+.box img {
+    width: 145px;
+    height: 196px;
+}
+.c2{
+    right: -145px;
+}
+.images img {
+    width: 159px;
+    height: 150px;
+     padding-top: 30px;
+}
+.kassieimg {
+    padding-left: unset;
+}
+.container1{
+    height: unset;
+}
+.off{
+    display: none;
+}
+
+}
+
+
+
+@media only screen and (min-width:600px) and (max-width:900px){
+  nav{
+        flex-wrap: wrap;
+    }
+     .menu{
+        flex-wrap: wrap;
+        gap: 7px;
+    }
+    .contact{
+        font-size: 14px;
+        padding: 16px;
+        border-radius: 30px;
+    }
+    .gaming {
+    width: 100%;
+    
+    padding: 35px;
+
+}
+.gaming h1 {
+    font-size: 25px;
+}
+.make p {
+    
+    font-size: 12px;
+}
+.gaming button {
+    width: 67%;
+    font-size: 15px;
+}
+.box2{
+    flex-wrap:wrap;
+    width: 100%;
+}
+.about{
+    flex-wrap: wrap;
+    padding-top: 50px;
+    padding: 40px;
+   
+}
+.off{
+    display: none;
+}
+.c1 {
+    width: 197px;
+    height: 191px;
+}
+.thechara{
+    flex-wrap: wrap;
+    padding: 26px;
+}
+.scrolling{
+    flex-wrap: wrap;
+}
+.overall{
+    flex-wrap: wrap;
+    height: unset;
+}
+.top3{
+    padding: 25px;
+}
+.allrev{
+    flex-wrap: wrap;
+    padding: 35px;
+    height: unset;
+}
+.footer-content{
+    flex-wrap: wrap;
+    height: unset;
+    justify-content: unset;
+}
+.game{
+    width: 100%;
+}
+.footer-content i {
+    font-size: 26px;
+}
+.box11{
+    height: unset;
+}
+.box button{
+    left: 52px;
+}
+.box2 button{
+    width: 54%;
+   
+}
+.box {
+    width: 266px;
+    padding: 20px;
+}
+.box img {
+    width: 145px;
+    height: 196px;
+}
+.c2{
+    right: -145px;
+}
+.images img {
+    width: 159px;
+    height: 150px;
+     padding-top: 30px;
+}
+.kassieimg {
+    padding-left: unset;
+}
+.container1{
+    height: unset;
+}
+
+.box1{
+    margin: auto;
+}
+.images{
+    margin: auto;
+}
+
+
+}
+
+@media only screen and (min-width:900px) and (max-width:1275px){
+nav{
+    flex-wrap: wrap;
+}
+.gaming{
+    width: 78%;
+}
+.about{
+    flex-wrap: wrap;
+}
+.box1{
+    margin: auto;
+}
+.box2{
+    width: 100%;
+    gap: 40px;
+}
+.scrolling{
+    flex-wrap: wrap;
+}
+
+}

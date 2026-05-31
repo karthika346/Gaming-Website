@@ -1,0 +1,295 @@
+    *{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.circle{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-image: linear-gradient(red,blue);
+    opacity: 0;
+    animation: blink 2s infinite;
+   position: relative;
+
+}
+
+.crc1{
+     top: 0px;
+     left: 240px;
+    
+}
+.crc2{
+     top: 350px;
+     left: 240px;
+    
+}
+.crc3{
+     top: 450px;
+     left: 590px;
+    
+}
+.crc4{
+     top: 50%;
+     left: 70%;
+    
+}
+.crc5{
+    top:400px;
+    left: 240px;
+}
+.crc6{
+   top: 600px;
+   left: 310px;
+    
+}
+@keyframes blink {
+    from{
+        opacity: 0;
+
+    }
+    to{
+        opacity: 1;
+    }
+    
+}
+.play{
+    background-color: black;
+    color: lightblue;
+    text-align: center;
+    padding: 50px;
+    
+   
+ 
+}
+section{
+    overflow: hidden;
+}
+.container1{
+    background-color: black;
+}
+nav{
+   
+    padding:30px 70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+input:checked~.menu {
+    left: 0%;
+}
+input {
+    display: none;
+}
+label i{
+    opacity: 0;
+    font-size: 30px;
+    color: white;
+}
+
+@keyframes updown {
+    from{
+        opacity: 0;
+        top: -500px;
+    }
+    to{
+        opacity: 1;
+        top: 0;
+    }
+}
+.menu button{
+    font-size: 15px;
+    padding: 10px;
+    width: 120px;
+    color: white;
+    background-color: black;
+    border-top-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    box-shadow: 0 4px 10px black, 0 6px 10px white;
+}
+
+.menu a:hover{
+    color: aqua;
+    transform: scale(1.1);
+}
+.logo{
+    color:white;
+    font-size:40px;
+    font-weight:bold;
+}
+
+.menu{
+    display:flex;
+    align-items:center;
+    gap:55px;
+    cursor: pointer;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-size:20px;
+    font-weight:700;
+}
+.contact{
+    font-size: 25px;
+    padding: 15px;
+    background-color: black;
+    border-top-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    box-shadow: 0 4px 10px black, 0 6px 10px white;
+}
+.contact:hover{
+    transform: scale(1.5);
+    background-color: blueviolet;
+    box-shadow: 0 0 10px lightblue,0 0 10px lightcoral;
+}
+
+
+   
+
+
+.container5{
+    display: flex;
+    gap: 40px;
+    padding: 30px;
+    justify-content:space-evenly;
+}
+.box22:hover{
+    box-shadow: 0 4px 10px violet,0 6px 10px white;
+    transition: 2s;
+    transform: rotatey(360deg) scale(1.1);
+}
+
+    .box22 img{
+   width: 250px;
+   height: 200px;
+   border-radius: 20px;
+     box-shadow: 0 4px 10px black,0 6px 10px white;
+   background-color: red;
+   
+  
+    }
+    .box33{
+     width: 200px;
+   height: 300px;
+   background-color: lightgreen;   
+  animation: up 2s;
+   opacity: 0;
+    
+    }
+
+
+    footer{
+    background-color: black;
+}
+.footer-content{
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 50px;
+    height: 300px;
+    color: white;
+}
+
+.game img{
+    width: 100px;
+    height: 100px;
+}
+.gaming11{
+    display:flex;
+}
+.gaming11 h2{
+    margin-top: 40px;
+    margin-left: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.link{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.link h5{
+    font-size: 20px
+}
+.footer-content i{
+    font-size: 35px;
+}
+.game{
+    width: 30%;
+}
+.icon i{
+    color: gray;
+}
+
+
+    @media only screen and (min-width:300px) and (max-width:1220px){
+
+
+        .container5{
+            flex-wrap: wrap;
+            padding: unset;
+            padding-top: 40px;
+        }
+        .whole-contain{
+            display: flex;
+        }
+        .play {
+  
+    padding: 30px;
+    }
+    .footer-content{
+        flex-wrap: wrap;
+        height: unset;
+        padding: 10px;
+    }
+    .game img {
+    width: 85px;
+    height: 85px;
+    }
+    .gaming11 h2 {
+   
+    margin-left:unset;
+    font-size: 20px;
+    }
+}
+
+@media only screen  and (max-width:1021px){
+
+  .menu{
+         position: fixed;
+        background-color:black;
+        left: -100%;
+        top: 70px;
+        color: white;
+        width: 100%;
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+        padding: 30px;
+        transition: all 1s;
+    }
+    label i{
+        opacity: 1;
+    }
+
+
+}
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
